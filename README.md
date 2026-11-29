@@ -57,3 +57,7 @@
   - predavanja:
     [merjenje časa](predavanja/12-merjenje-casa/merjenje-casa.md)
   - vaje: [posredovanje sporočil](vaje/07-posredovanje-sporocil/Posredovanje-sporocil.md)
+
+- Teden 09:
+  - predavanja:
+    
