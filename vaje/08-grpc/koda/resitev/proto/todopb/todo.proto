@@ -1,0 +1,37 @@
+// Opis sporočil in storitev gRPC za shrambo nalog
+//
+// Kodo v jeziku Go (todo.pb.go, todo_grpc.pb.go) ustvarimo iz korena modula z ukazom
+//      go generate ./...
+// ki izvede direktivo //go:generate v datoteki generate.go.
+//
+// Na gruči Arnes:
+//      module load Go
+//      module load protobuf
+//      go install google.golang.org/protobuf/cmd/protoc-gen-go@latest (samo ob prvi uporabi)
+//      go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@latest (samo ob prvi uporabi)
+//      export PATH="$PATH:$(go env GOPATH)/bin"
+//      srun go generate ./...
+
+syntax = "proto3";
+
+package todo;
+option go_package = "todo/proto/todopb";
+
+import "google/protobuf/empty.proto";
+
+message Todo {
+    string  Task = 1;
+    bool    Completed = 2;
+}
+
+message TodoStorage {
+    repeated Todo todos = 1;
+}
+
+service CRUD {
+    rpc Create(Todo) returns (google.protobuf.Empty);
+    rpc Read(Todo) returns (TodoStorage);
+    rpc Update(Todo) returns (google.protobuf.Empty);
+    rpc Delete(Todo) returns (google.protobuf.Empty);
+    rpc ReadAll(google.protobuf.Empty) returns (stream Todo);
+}
