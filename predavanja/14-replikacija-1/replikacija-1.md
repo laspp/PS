@@ -93,3 +93,5 @@
     - problem rešimo tako, da bit umazan/čist nadomestimo z uvedbo različic zapisov
 
   <img src="slike/replikacija-verizna-umazan-zapis.png" width="70%" />
+
+- vizualizacija verižne replikacije: [https://github.com/NejcDr/Chain-Replication-Visualization](https://github.com/NejcDr/Chain-Replication-Visualization)
