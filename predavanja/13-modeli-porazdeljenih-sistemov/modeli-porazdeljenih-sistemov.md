@@ -21,33 +21,33 @@
 
 - v nadaljevanju bomo večinoma predpostavili, da imamo povezave s sprejemljivimi izgubami, obnovljive procese in delno sinhrono obnašanje
 
-## Problem dveh generalov in bizantinski generali [CDS:2.1, CDS:2.2]
+- modeli na primerih [CDS:2.1, CDS:2.2]
 
-- problem dveh generalov
-  - vojski dveh generalov oblegata mesto; zmagata samo, če napadeta hkrati; če napade samo ena, izgubi
-  - generala se o času napada dogovarjata s sporočili, ki jih nosi sel; sla lahko sovražnik zajame, zato sporočilo ne pride do drugega generala (povezava s sprejemljivimi izgubami)
-  - general, ki pošlje zadnje sporočilo, nikoli ne ve, ali je prispelo, zato gotovega dogovora ne dosežemo s še tako velikim številom sporočil
-  - verjetnost uspeha povečamo, če general isto sporočilo pošlje z več sli hkrati, gotovosti pa ne dosežemo nikoli
-  - v praksi problem obidemo tako, da je dejanje mogoče razveljaviti
+  - povezava s sprejemljivimi izgubami: problem dveh generalov
+    - vojski dveh generalov oblegata mesto; zmagata samo, če napadeta hkrati; če napade samo ena, izgubi
+    - generala se o času napada dogovarjata s sporočili, ki jih nosi sel; sla lahko sovražnik zajame, zato sporočilo ne pride do drugega generala (povezava s sprejemljivimi izgubami)
+    - general, ki pošlje zadnje sporočilo, nikoli ne ve, ali je prispelo, zato gotovega dogovora ne dosežemo s še tako velikim številom sporočil
+    - verjetnost uspeha povečamo, če general isto sporočilo pošlje z več sli hkrati, gotovosti pa ne dosežemo nikoli
+    - v praksi problem obidemo tako, da je dejanje mogoče razveljaviti
 
-  <img src="slike/dva-generala.png" width="90%"/>
+    <img src="slike/dva-generala.png" width="90%"/>
 
-- problem bizantinskih generalov
-  - povezave so zanesljive, nekateri generali pa so izdajalci in drugim pošiljajo različna sporočila
-  - zvesti generali se morajo dogovoriti za isti načrt
-  - dogovor je mogoč, če je izdajalcev manj kot tretjina
-  - primer s tremi generali, med katerimi je en izdajalec
+  - bizantinski model procesa: problem bizantinskih generalov
+    - povezave so zanesljive, nekateri generali pa so izdajalci in drugim pošiljajo različna sporočila
+    - zvesti generali se morajo dogovoriti za isti načrt
+    - dogovor je mogoč, če je izdajalcev manj kot tretjina
+    - primer s tremi generali, med katerimi je en izdajalec
 
-    <img src="slike/bizantinski-generali.png" width="90%"/>
+      <img src="slike/bizantinski-generali.png" width="90%"/>
 
-    - dogovor ni mogoč, saj general 3 ne more ločiti, ali mu laže general 1 ali general 2
+      - dogovor ni mogoč, saj general 3 ne more ločiti, ali mu laže general 1 ali general 2
 
-  - primer s štirimi generali, med katerimi je en izdajalec
-    - general 1 pošlje ukaz generalom 2, 3 in 4
-    - vsak od generalov 2, 3 in 4 prejeti ukaz posreduje drugima dvema
-    - vsak od njih ima tako tri ukaze in izbere večinskega
-      - če je izdajalec general 4, zvesta generala 2 in 3 dobita dvakrat pravi ukaz in enkrat lažnega, zato oba izbereta ukaz generala 1
-      - če je izdajalec general 1 in pošlje različne ukaze (generaloma 2 in 3 napad, generalu 4 umik), zvesti generali ukaze pošteno posredujejo; vsi ostali generali dobijo enake ukaze in izberejo istega (večinskega)
+    - primer s štirimi generali, med katerimi je en izdajalec
+      - general 1 pošlje ukaz generalom 2, 3 in 4
+      - vsak od generalov 2, 3 in 4 prejeti ukaz posreduje drugima dvema
+      - vsak od njih ima tako tri ukaze in izbere večinskega
+        - če je izdajalec general 4, zvesta generala 2 in 3 dobita dvakrat pravi ukaz in enkrat lažnega, zato oba izbereta ukaz generala 1
+        - če je izdajalec general 1 in pošlje različne ukaze (generaloma 2 in 3 napad, generalu 4 umik), zvesti generali ukaze pošteno posredujejo; vsi ostali generali dobijo enake ukaze in izberejo istega (večinskega)
 
 
 ## Zaznavanje napak [UDS:7, CDS:1.3, CDS:2.4]
