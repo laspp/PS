@@ -59,7 +59,7 @@
 - pošiljatelj teh primerov ne loči med seboj: ve samo, da potrditve ni
 - rešitve:
   - v najslabšem primeru bo pošiljatelj čakal v nedogled
-  - pošiljatelj po izteku časovne omejitve sklepa, da prejemnik ni dosegljiv, in zaključi z napako ali ponovi posredovanje sporočila; koliko časa čakati? prekratka omejitev povzroča lažne napake, predolga upočasni odziv
+  - pošiljatelj po izteku časovne omejitve sklepa, da prejemnik ni dosegljiv, in zaključi z napako ali ponovi posredovanje sporočila; prekratka omejitev povzroča lažne napake, predolga upočasni odziv
   - ponovno posredovanje je varno samo za idempotentne zahteve (ponovna izvedba ne spremeni rezultata) ali če prejemnik prepozna podvojene zahteve (npr. po enolični oznaki zahteve)
 
 - robustni sistemi (sistemi, odporni na napake)
@@ -77,4 +77,4 @@
     - pošiljanje periodičnih zahtev in potrjevanje (*angl.* ping); te pošiljamo tudi potem, ko prejemnik ni dosegljiv; na ta način ugotovimo, kdaj je spet na voljo
     - srčni utrip (*angl.* heartbeat) pošilja vsaka stran posebej; ko signala dlje časa ne dobimo, sklepamo, da je povezava padla
   - idealni detektor napak (proces označi za zrušen natanko tedaj, ko se je zrušil) obstaja samo v sinhronem sistemu z neobnovljivimi procesi in zanesljivimi povezavami
-  - v delno sinhronem sistemu idealnega detektorja napak ni, niti za neobnovljive procese: če proces ne odgovori pravočasno, ne vemo, ali se je zrušil ali je le počasen; v praksi zato proces po izteku časovne omejitve označimo za zrušen; ko se proces spet oglasi, odločitev popravimo in časovno omejitev podaljšamo, zato se detektor sčasoma ne moti več – tak detektor je končno idealen (*angl.* eventually perfect)
+  - v delno sinhronem sistemu idealnega detektorja napak ni: če proces ne odgovori pravočasno, ne vemo, ali se je zrušil ali je le počasen; v praksi zato proces po izteku časovne omejitve označimo za zrušen; ko se proces spet oglasi, odločitev popravimo in časovno omejitev podaljšamo, zato se detektor sčasoma ne moti več – tak detektor je končno idealen (*angl.* eventually perfect)
