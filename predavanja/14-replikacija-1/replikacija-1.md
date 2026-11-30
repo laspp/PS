@@ -33,8 +33,7 @@
     - vzemimo, da vsi delujoči procesi dobijo enake vhode v enakem zaporedju
     - če je en končni avtomat pokvarjen, bo drugače prehajal čez stanja in imel drugačne izhode
     - če se končni avtomat (proces) ob napaki zaustavi, odjemalcu zadošča odgovor katerega koli delujočega procesa, zato je za odpornost na $f$ napak dovolj $f+1$ končnih avtomatov
-    - pri delno sinhronem sistemu potrebujemo delujočo večino, torej $2f+1$ procesov; to velja tudi za obnovljive procese, ki stanje shranjujejo v trajni pomnilnik
-    - v delno sinhronem sistemu mora ob $f$ napakah ostati delujoča večina, da se lahko procesi dogovorijo o zaporedju vhodov, zato potrebujemo $2f+1$ procesov; to velja tudi za obnovljive procese, ki stanje shranjujejo v trajni pomnilnik
+    - pri obnovljivih procesih, ki stanje shranjujejo v trajni pomnilnik, ali delno sinhronem sistemu mora ob $f$ napakah ostati delujoča večina, da se lahko procesi dogovorijo o zaporedju vhodov, zato potrebujemo $2f+1$ procesov
     
   - primer:
     - en proces, voditelj, s sporočili razširja operacije na shrambi
