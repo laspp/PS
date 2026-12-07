@@ -1,0 +1,2 @@
+# korpus vhodov, ki ga ustvari fuzzer (go test -fuzz)
+testdata/fuzz/
