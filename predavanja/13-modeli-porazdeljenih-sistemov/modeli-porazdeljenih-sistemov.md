@@ -52,6 +52,15 @@
 
 ## Zaznavanje napak [UDS:7, CDS:1.3, CDS:2.4]
 
+- robustni sistemi (sistemi, odporni na napake)
+  - robusten sistem je načrtovan tako, da deluje kljub določenim odpovedim
+    - diskovna polja (RAID)
+    - porazdeljeni datotečni sistemi (Ceph)
+  - izogibanje posameznim točkam odpovedi (*angl.* single point of failure)
+    - če imamo eno stikalo, nam nič ne pomaga pet vozlišč, povezanih nanj
+    - internet se ne bo ustavil, če izpade posamezno vozlišče ali usmerjevalnik
+  - prvi korak je zaznavanje možnih napak
+
 - pri posredovanju sporočila gre lahko kaj narobe: sporočilo ne prispe do prejemnika, prejemnik se zruši, potrditev ne pride do pošiljatelja, sporočilo ali potrditev sta lahko zakasnjena zaradi zasičenosti omrežja ali preobremenjenega prejemnika
 
   <img src="slike/sporocanje-napake.png" width="75%"/>
@@ -62,15 +71,6 @@
   - pošiljatelj po izteku časovne omejitve sklepa, da prejemnik ni dosegljiv, in zaključi z napako ali ponovi posredovanje sporočila; prekratka omejitev povzroča lažne napake, predolga upočasni odziv
   - ponovno posredovanje je varno samo za idempotentne zahteve (ponovna izvedba ne spremeni rezultata) ali če prejemnik prepozna podvojene zahteve (npr. po enolični oznaki zahteve)
 
-- robustni sistemi (sistemi, odporni na napake)
-  - robusten sistem je načrtovan tako, da deluje kljub določenim odpovedim
-    - diskovna polja (RAID)
-    - porazdeljeni datotečni sistemi (Ceph)
-  - izogibanje posameznim točkam odpovedi (*angl.* single point of failure)
-    - če imamo eno stikalo, nam nič ne pomaga pet vozlišč, povezanih nanj
-    - internet se ne bo ustavil, če izpade posamezno vozlišče ali usmerjevalnik
-  - prvi korak je zaznavanje možnih napak
-
 - zaznavanje napak v porazdeljenem sistemu
   - za procese, ki komunicirajo redkeje, je dovolj, da težavo zaznamo ob pošiljanju sporočila
   - za procese, ki pogosto komunicirajo, povezavo raje neprestano preverjamo
@@ -78,3 +78,4 @@
     - srčni utrip (*angl.* heartbeat) pošilja vsaka stran posebej; ko signala dlje časa ne dobimo, sklepamo, da je povezava padla
   - idealni detektor napak (proces označi za zrušen natanko tedaj, ko se je zrušil) obstaja samo v sinhronem sistemu z neobnovljivimi procesi in zanesljivimi povezavami
   - v delno sinhronem sistemu idealnega detektorja napak ni: če proces ne odgovori pravočasno, ne vemo, ali se je zrušil ali je le počasen; v praksi zato proces po izteku časovne omejitve označimo za zrušen; ko se proces spet oglasi, odločitev popravimo in časovno omejitev podaljšamo, zato se detektor sčasoma ne moti več – tak detektor je končno idealen (*angl.* eventually perfect)
+  
