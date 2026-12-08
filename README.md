@@ -65,5 +65,5 @@
   - vaje: [grpc](vaje/08-grpc/Grpc.md)
 
 - Teden 10:
-  - predavanja:
+  - predavanja: [replikacija z voditeljem](predavanja/15-replikacija-2/replikacija-2.md)
   - vaje: [testiranje programske kode](vaje/09-testiranje-programske-kode/Testiranje.md)  
