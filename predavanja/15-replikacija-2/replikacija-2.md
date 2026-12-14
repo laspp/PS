@@ -138,12 +138,7 @@
       - volitve za kandidata trajajo predolgo
       - sledilec predolgo ne dobi sporočila od voditelja
     - začne novo obdobje
-- primer 4: potem, ko imamo voditelja, enemu od sledilcev poteče časovnik
-  - ustavimo simulacijo (tipka .)
-  - na enem od sledilcev se izteče časovnik (desni klik nanj in timeout)
-  - nadaljujemo simulacijo (tipka .)
-  - sledilec postane kandidat z višjo oznako volilnega obdobja, zmaga na volitvah
-- primer 5: imamo voditelja, sporočila ne pridejo do sledilca, sledilec sproži nove volitve
+- primer 4: imamo voditelja, sporočila ne pridejo do sledilca, sledilec sproži nove volitve
   - počakamo, da sporočila letijo proti sledilcem
   - ustavimo simulacijo (tipka .)
   - sporočilo, ki gre proti izbranemu sledilcu, uničimo (desni klik na sporočilo in drop)
@@ -248,14 +243,14 @@
   - omrežje se razdeli: ustavimo simulacijo (tipka .) ter ustavimo S3, S4 in S5 (desni klik, stop)
   - skupina z voditeljem (S1, S2)
     - voditelju S1 dodamo dva zapisa (tipka C) in nadaljujemo simulacijo (tipka .)
-    - S1 zapisa pošlje S2, vendar ostaneta nepotrjena (črtkana obroba), saj sta le na dveh od petih procesov
+    - S1 zapisa pošlje S2, vendar ostaneta nepotrjena
     - S1 ostaja voditelj in pošilja srčne utripe; S2 jih dobiva, zato ne sproži volitev
     - odjemalec potrditve ne dobi
   - večja skupina (S3, S4, S5)
-    - ko proti S3, S4 in S5 ni na poti nobenih sporočil, ustavimo simulacijo (tipka .); sporočila na poti lahko tudi uničimo (desni klik na sporočilo in drop)
+    - ko proti S3, S4 in S5 ni na poti nobenih sporočil, ustavimo simulacijo (tipka .)
     - ustavimo S1 in S2 (desni klik, stop) ter zbudimo S3, S4 in S5 (desni klik, resume)
     - nadaljujemo simulacijo (tipka .); ko enemu od procesov poteče časovnik, postane kandidat z višjo številko obdobja in zmaga na volitvah
-    - novemu voditelju dodamo dva zapisa (tipka C); zapisa sta potrjena, saj sta na treh od petih procesov
+    - novemu voditelju dodamo dva zapisa (tipka C), ki jih večja skupina potrdi
   - omrežje se spet vzpostavi: zbudimo S1 in S2 (desni klik, resume)
     - S1 in S2 od novega voditelja dobita sporočilo z višjo številko obdobja in jo privzameta
     - zapisa 4 in 5 v njunih dnevnikih imata drugo številko obdobja kot voditeljeva, zato ju zavržeta in zamenjata z voditeljevima
