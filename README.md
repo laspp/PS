@@ -67,3 +67,15 @@
 - Teden 10:
   - predavanja: [replikacija z voditeljem](predavanja/15-replikacija-2/replikacija-2.md)
   - vaje: [testiranje programske kode](vaje/09-testiranje-programske-kode/Testiranje.md)  
+
+ Teden 11:
+  - predavanja:
+    [soglasje, skladnost in replikacija brez sporov](predavanja/16-replikacija-3/replikacija-3.md),
+    [razširjanje sporočil](predavanja/17-razsirjanje-sporocil/razsirjanje-sporocil.md)
+  - vaje:
+
+### Grafične procesne enote
+
+- Teden 12:
+  - predavanja:
+    [grafične procesne enote](predavanja/19-gpe/gpe.md)
