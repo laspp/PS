@@ -66,4 +66,8 @@
 
 - Teden 10:
   - predavanja: [replikacija z voditeljem](predavanja/15-replikacija-2/replikacija-2.md)
-  - vaje: [testiranje programske kode](vaje/09-testiranje-programske-kode/Testiranje.md)  
+  - vaje: [testiranje programske kode](vaje/09-testiranje-programske-kode/Testiranje.md)
+
+- Teden 11:
+  - predavanja:
+  - vaje: [programski vmesnik CUDA](vaje/10-CUDA/CUDA.md)  
