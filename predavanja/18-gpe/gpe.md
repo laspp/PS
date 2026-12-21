@@ -21,7 +21,7 @@
 - na začetku samo programski vmesniki za delo z grafiko (Direct3D, OpenGL)
   - pretvarjanje splošnih operacij v grafične operacije nad slikovnimi točkami, vozlišči, trikotniki
   - algoritmi postanejo nepotrebno kompleksni in nepregledni
-- proizvajalci grafičnih procesnih na njih podprejo tudi operacije v plavajoči vejici in druge
+- proizvajalci grafičnih procesnih enot na njih podprejo tudi operacije v plavajoči vejici in druge
   - programiranje GPE postane podobno programiranju CPE
 - programski vmesniki
   - CUDA (Nvidia)
@@ -127,7 +127,7 @@
     - prenos podatkov na napravo (4)
     - sproži izvajanje programa na napravi (5)
     - prenos podatkov nazaj na gostitelja (7)
-  - vzporedno izvajane kode na napravi (6)
+  - vzporedno izvajanje kode na napravi (6)
     - ščepec ali jedro (*angl.* kernel)
     - kodo izvaja vsaka nit
 - asinhrono izvajanje
