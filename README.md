@@ -72,10 +72,11 @@
   - predavanja:
     [soglasje, skladnost in replikacija brez sporov](predavanja/16-replikacija-3/replikacija-3.md),
     [razširjanje sporočil](predavanja/17-razsirjanje-sporocil/razsirjanje-sporocil.md)
-  - vaje:
+  - vaje: /
 
 ### Grafične procesne enote
 
 - Teden 12:
   - predavanja:
     [grafične procesne enote](predavanja/19-gpe/gpe.md)
+  - vaje: [programski vmesnik CUDA](vaje/10-CUDA/CUDA.md)
