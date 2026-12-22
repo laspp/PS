@@ -131,4 +131,4 @@ Filtriranje izvedite na grafični procesni enoti s pomočjo ogrodja CUDA. Pri te
 
 Za izhodišče lahko uporabite priloženo [kodo](./koda/imageCp/imageCp.cu). Pri iskanju mediane je potrebno urediti vrednosti slikovnih točk znotraj okna po velikosti. Poslužite se lahko poljubnega algoritma za urejanje, pri tem upoštevajte, da je seznam vrednosti za urejanje majhen (9 števil).
 
-**Rok za oddajo: 21. 12. 2026**
+**Rok za oddajo: 4. 1. 2027**
