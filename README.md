@@ -80,10 +80,9 @@
   - predavanja:
     [grafične procesne enote](predavanja/18-gpe/gpe.md),
     [programski vmesnik CUDA](predavanja/19-cuda/cuda.md),
-  - vaje: /
-
-- Teden 13:
-  - predavanja:
     [primeri programov za grafične procesne enote](predavanja/20-cuda-primeri/cuda-primeri.md)
   - vaje: [programski vmesnik CUDA](vaje/10-CUDA/CUDA.md)
- 
+
+- Teden 13:
+  - predavanja: odpadejo
+  - vaje: odpadejo
