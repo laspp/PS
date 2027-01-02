@@ -56,7 +56,7 @@ int main(int argc, char **argv) {
 		hb[i] = (float)rand()/RAND_MAX;
 	}
 
-	// prenesemo vektorja a in b iz gostitelja na napravo
+	// prenesemo vektorja a in b z gostitelja na napravo
 	checkCudaErrors(cudaMemcpy(da, ha, vectorLength * sizeof(float), cudaMemcpyHostToDevice));
 	checkCudaErrors(cudaMemcpy(db, hb, vectorLength * sizeof(float), cudaMemcpyHostToDevice));
 
@@ -69,7 +69,7 @@ int main(int argc, char **argv) {
 	// počakamo, da vse niti na napravi zaključijo
 	checkCudaErrors(cudaDeviceSynchronize());
 
-	// vektor c prekopiramo iz naprave na gostitelja
+	// vektor c prekopiramo z naprave na gostitelja
 	checkCudaErrors(cudaMemcpy(hc, dc, vectorLength * sizeof(float), cudaMemcpyDeviceToHost));
 
 	// preverimo rezultat

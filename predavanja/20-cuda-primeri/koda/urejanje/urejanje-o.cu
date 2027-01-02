@@ -62,7 +62,7 @@ int main(int argc, char **argv) {
 	struct timespec startDevice, stopDevice;
 	clock_gettime(CLOCK_MONOTONIC, &startDevice);
 
-	// prenesemo tabelo a iz gostitelja na napravo
+	// prenesemo tabelo a z gostitelja na napravo
 	checkCudaErrors(cudaMemcpy(da, ha, tableLength * sizeof(int), cudaMemcpyHostToDevice));
 
 	// zaženemo kodo na napravi
@@ -78,7 +78,7 @@ int main(int argc, char **argv) {
 	// počakamo, da vse niti na napravi zaključijo
 	checkCudaErrors(cudaDeviceSynchronize());
 
-	// tabelo a prekopiramo iz naprave na gostitelja
+	// tabelo a prekopiramo z naprave na gostitelja
 	checkCudaErrors(cudaMemcpy(ha, da, tableLength * sizeof(int), cudaMemcpyDeviceToHost));
 
 	// merjenje časa na napravi - konec

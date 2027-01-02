@@ -79,7 +79,7 @@ int main(int argc, char **argv) {
 	struct timespec startKernel, stopKernel;
 	clock_gettime(CLOCK_MONOTONIC, &startDevice);
 
-	// prenesemo vektorja a in b iz gostitelja na napravo
+	// prenesemo vektorja a in b z gostitelja na napravo
 	checkCudaErrors(cudaMemcpy(da, ha, vectorLength * sizeof(float), cudaMemcpyHostToDevice));
 	checkCudaErrors(cudaMemcpy(db, hb, vectorLength * sizeof(float), cudaMemcpyHostToDevice));
 
@@ -97,7 +97,7 @@ int main(int argc, char **argv) {
 	clock_gettime(CLOCK_MONOTONIC, &stopKernel);
 	double timeKernel = (stopKernel.tv_sec - startKernel.tv_sec) * 1e3 + (stopKernel.tv_nsec - startKernel.tv_nsec) / 1e6;
 
-	// vektor p prekopiramo iz naprave na gostitelja
+	// vektor p prekopiramo z naprave na gostitelja
 	checkCudaErrors(cudaMemcpy(hp, dp, numBlocks * sizeof(float), cudaMemcpyDeviceToHost));
 
 	// dokončamo izračun razdalje za napravo

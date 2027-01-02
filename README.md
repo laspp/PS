@@ -79,10 +79,19 @@
 - Teden 12:
   - predavanja:
     [grafične procesne enote](predavanja/18-gpe/gpe.md),
-    [programski vmesnik CUDA](predavanja/19-cuda/cuda.md),
-    [primeri programov za grafične procesne enote](predavanja/20-cuda-primeri/cuda-primeri.md)
+    [programski vmesnik CUDA](predavanja/19-cuda/cuda.md)
   - vaje: [programski vmesnik CUDA](vaje/10-CUDA/CUDA.md)
 
 - Teden 13:
   - predavanja: odpadejo
   - vaje: odpadejo
+
+- Teden 14:
+  - predavanja: 
+  [primeri programov za grafične procesne enote](predavanja/20-cuda-primeri/cuda-primeri.md), 
+  [primer izpita](predavanja/21-primer-izpita/Izpit-20260122.pdf)
+
+
+- Teden 15:
+  - predavanja: obisk podatkovnega centra Arnes in IJS
+  - vaje:

@@ -57,7 +57,7 @@ int main(int argc, char **argv) {
 		ceil(log2(tableLength)) != floor(log2(tableLength)) ||
     	ceil(log2(numThreads)) != floor(log2(numThreads)) || 
 		2 * numThreads > tableLength) {
-		printf("usage:\n\t%s <number of block threads> <table length (power of 2)>\n", argv[0]);
+		printf("usage:\n\t%s <number of block threads (power of 2)> <table length (power of 2)>\n", argv[0]);
 		exit(EXIT_FAILURE);
 	}
 
@@ -83,7 +83,7 @@ int main(int argc, char **argv) {
 	struct timespec startDevice, stopDevice;
 	clock_gettime(CLOCK_MONOTONIC, &startDevice);
 
-	// prenesemo tabelo a iz gostitelja na napravo
+	// prenesemo tabelo a z gostitelja na napravo
 	checkCudaErrors(cudaMemcpy(da, ha, tableLength * sizeof(int), cudaMemcpyHostToDevice));
 
 	// zaženemo kodo na napravi
@@ -104,7 +104,7 @@ int main(int argc, char **argv) {
 	// počakamo, da vse niti na napravi zaključijo
 	checkCudaErrors(cudaDeviceSynchronize());
 
-	// tabelo a prekopiramo iz naprave na gostitelja
+	// tabelo a prekopiramo z naprave na gostitelja
 	checkCudaErrors(cudaMemcpy(ha, da, tableLength * sizeof(int), cudaMemcpyDeviceToHost));
 
 	// merjenje časa na napravi - konec
