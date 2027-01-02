@@ -81,12 +81,17 @@
 
 ## Primer: bitonično urejanje
 
-- neobičajen algoritem za urejanje
-- zelo enostavno ga je vzporediti, saj niti v vseh korakih delajo na ločenih podatkih
-- algoritem ni intuitiven, uporablja precej pregrad
-
-- algoritem po korakih gradi urejene rezine podatkov, ki tvorijo bitonična zaporedja
-- bitonično zaporedje je zaporedje elementov, v katerem vrednosti najprej naraščajo, potem pa padajo
+- bitonično urejanje je izpeljanka urejanja z zlivanjem, pri kateri so pari elementov, ki jih primerjamo, znani vnaprej in niso odvisni od vrednosti
+- bitonična rezina je zaporedje elementov, v katerem vrednosti najprej naraščajo, potem pa padajo, ali obratno
+- če je rezina bitonična, jo znamo urediti z razpolavljanjem
+  - primerjamo elemente, oddaljene za pol rezine, in manjšega postavimo v zgornjo polovico (pri padajočem urejanju v spodnjo)
+    - vsi elementi v zgornji polovici so potem manjši ali enaki elementom v spodnji polovici (pri padajočem urejanju obratno)
+    - obe polovici sta spet bitonični, zato postopek ponovimo na vsaki posebej, dokler ne pridemo do sosednjih elementov
+  - primer: urejanje bitonične rezine z osmimi elementi na spodnji sliki
+- kako pridemo do bitonične rezine?
+  - sosednji rezini uredimo v nasprotnih smereh, prvo naraščajoče in drugo padajoče; skupaj tvorita dvakrat daljšo bitonično rezino
+  - začnemo s pari elementov in velikost rezine podvajamo
+- algoritem je enostavno vzporediti: v vsakem koraku niti delajo na ločenih parih, pred naslednjim korakom pa niti sinhroniziramo s pregrado
 - primerjave elementov v vsakem koraku sledijo vzorcu metulja (podobno kot pri algoritmu FFT)
 - pri osnovnem algoritmu mora biti število elementov v tabeli potenca števila 2
 
@@ -96,11 +101,11 @@
     - vsaka primerjava je sestavljena iz $\log_2{k}$ korakov, kjer primerjamo elemente, oddaljene za $j=k/2, k/4, \ldots, 1$
   - prva primerjava poteka na rezinah velikosti $k=2$
     - primerjamo sosednje elemente, ki jih izmenično urejamo naraščajoče in padajoče
-    - dobimo dve bitonični zaporedji
+    - po dve sosednji rezini skupaj tvorita bitonično rezino velikosti 4
   - druga primerjava poteka na rezinah velikosti $k=4$ v dveh korakih
     - najprej med elementi, ki so oddaljeni za $j=2$, s čimer v zgornji rezini urejamo naraščajoče, v spodnji rezini pa padajoče
     - nato še med elementi, ki so oddaljeni za $j=1$, saj moramo ponovno urediti elemente znotraj obeh rezin – v zgornji rezini urejamo naraščajoče, v spodnji rezini pa padajoče
-    - rezultat primerjave sta dve rezini, prva urejena naraščajoče, druga padajoče
+    - rezultat primerjave sta dve rezini, prva urejena naraščajoče, druga padajoče; skupaj tvorita bitonično rezino velikosti 8
   - tretja primerjava poteka na eni sami rezini velikosti $k=8$, ki jo urejamo naraščajoče v treh korakih
     - najprej primerjamo elemente, ki so oddaljeni za $j=4$
     - nato postopek ponavljamo na pol manjši razdalji, $j=j/2$

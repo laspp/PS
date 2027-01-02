@@ -2,7 +2,7 @@
 // 		argumenta: število niti v bloku in velikost tabele
 //		elementi tabele so inicializirani naključno
 // dela samo polovica niti
-// primer argumentov: srun --reservation=fri --partition=gpu --gpus=1 urejanje 1024 8388608
+// primer argumentov: srun --reservation=fri --partition=gpu --gpus=1 urejanje-o 1024 8388608
 
 #include <stdio.h>
 #include <stdlib.h>
